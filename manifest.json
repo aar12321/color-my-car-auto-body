@@ -1,0 +1,37 @@
+{
+  "business": "Color My Car Auto Body",
+  "vertical": "auto",
+  "category": "Auto body",
+  "city": "Newark NJ",
+  "slug": "color-my-car-auto-body",
+  "art_direction": "Graphite shop floor with amber warning-light accent; bold geometric sans",
+  "theme_key": "graphite-amber",
+  "layout_variant": 0,
+  "colors": {
+    "ink": "#12141A",
+    "paper": "#F7F5F1",
+    "accent": "#E8A317",
+    "secondary": "#2F6FED"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(973) 589-6144",
+    "address": "325-333 Jefferson St, Newark NJ 07105",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
